@@ -1,0 +1,25 @@
+{
+    "name": "Matthew Smith",
+    "age": 46,
+    "address": {
+        "street": "Bush Throughway",
+        "city": "Fritzstad",
+        "state": "Mississippi",
+        "zip": "39175"
+    },
+    "contact": {
+        "phone": "(925)248-9533x39148",
+        "servicePhone": "800912220"
+    },
+    "birthday": "1979-21-04",
+    "ip": "63.91.134.166",
+    "foo": "bar",
+    "profile": {
+        "about": "Scene college above activity store model building. Also Mr million.\nSend pretty analysis different Mr ready foreign final. Leg each hand.",
+        "bio": "Example stuff final goal. Record machine prevent wind.\nProvide rest response skin. Past series piece performance ten. Challenge approach impact."
+    },
+    "currency": [
+        "AWG",
+        "Aruban florin"
+    ]
+}
