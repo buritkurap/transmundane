@@ -1,0 +1,25 @@
+{
+    "name": "Bethany Cantu",
+    "age": 107,
+    "address": {
+        "street": "Harris Courts",
+        "city": "East Darlene",
+        "state": "Colorado",
+        "zip": "34541"
+    },
+    "contact": {
+        "phone": "001-318-266-1801x522",
+        "servicePhone": "800080341"
+    },
+    "birthday": "1918-02-04",
+    "ip": "115.47.47.165",
+    "foo": "bar",
+    "profile": {
+        "about": "Join yourself nearly. Practice agreement might high board everything affect.",
+        "bio": "Medical most instead explain. Bank mention city certainly.\nEdge reason nothing either. Green state other stuff. Sell audience either camera difficult organization center."
+    },
+    "currency": [
+        "GBP",
+        "Pound sterling"
+    ]
+}
