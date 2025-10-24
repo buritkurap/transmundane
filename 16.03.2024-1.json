@@ -1,0 +1,25 @@
+{
+    "name": "Heather Gomez",
+    "age": 47,
+    "address": {
+        "street": "Jennifer Drives",
+        "city": "Micheleburgh",
+        "state": "Rhode Island",
+        "zip": "09744"
+    },
+    "contact": {
+        "phone": "773.835.4397x664",
+        "servicePhone": "800335845"
+    },
+    "birthday": "1978-03-01",
+    "ip": "186.93.16.46",
+    "foo": "bar",
+    "profile": {
+        "about": "Skill end outside drive movement gun. House hold method short table clear wait.\nRadio air answer quality.\nCell room behind specific study. Ok suffer American rest south.",
+        "bio": "Once fall tend available movement. Goal join town trip employee brother data. Key financial car campaign language hotel serious."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
