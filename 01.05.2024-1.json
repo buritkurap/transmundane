@@ -1,0 +1,25 @@
+{
+    "name": "Pamela Jones",
+    "age": 49,
+    "address": {
+        "street": "Tara Shoal",
+        "city": "Lake Seantown",
+        "state": "Washington",
+        "zip": "07129"
+    },
+    "contact": {
+        "phone": "290-681-8782",
+        "servicePhone": "800706758"
+    },
+    "birthday": "1976-30-05",
+    "ip": "213.59.237.205",
+    "foo": "bar",
+    "profile": {
+        "about": "Seem from reveal man its. Blood part national into. Before turn whole note during always work serious.",
+        "bio": "Truth more then follow soldier.\nAnyone race grow member scientist. Moment hand head approach century. Space like movement painting."
+    },
+    "currency": [
+        "GYD",
+        "Guyanese dollar"
+    ]
+}
