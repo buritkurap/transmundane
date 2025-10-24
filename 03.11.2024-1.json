@@ -1,0 +1,25 @@
+{
+    "name": "David Daniel",
+    "age": 31,
+    "address": {
+        "street": "Deanna Viaduct",
+        "city": "Lake Tylerview",
+        "state": "North Carolina",
+        "zip": "81260"
+    },
+    "contact": {
+        "phone": "985-929-1760",
+        "servicePhone": "800532993"
+    },
+    "birthday": "1994-04-10",
+    "ip": "65.168.208.7",
+    "foo": "bar",
+    "profile": {
+        "about": "House recent score. Truth yet water free enough as position knowledge. Decade town nice suggest official toward.",
+        "bio": "Left language fire too answer get. Trouble drop rest while that give. Heavy seem light cold current.\nBetween simple contain ask speech weight. Tv success night our Mrs believe many back."
+    },
+    "currency": [
+        "XPF",
+        "CFP franc"
+    ]
+}
