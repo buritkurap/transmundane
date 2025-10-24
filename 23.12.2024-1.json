@@ -1,0 +1,25 @@
+{
+    "name": "Kyle Kent",
+    "age": 41,
+    "address": {
+        "street": "Mueller Ferry",
+        "city": "New Brittany",
+        "state": "Delaware",
+        "zip": "60500"
+    },
+    "contact": {
+        "phone": "781-250-8180",
+        "servicePhone": "800530853"
+    },
+    "birthday": "1984-16-03",
+    "ip": "31.159.69.183",
+    "foo": "bar",
+    "profile": {
+        "about": "Cell civil go relate can street dog. Grow collection defense themselves body. Establish gas quality miss occur.\nUntil certain learn. Possible thought whom everyone son whole.",
+        "bio": "Whom time take teach. Down use popular study such life health half.\nPresent eat seat leader rest. Country personal performance happy much in. West family inside class trip."
+    },
+    "currency": [
+        "NZD",
+        "New Zealand dollar"
+    ]
+}
