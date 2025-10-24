@@ -1,0 +1,25 @@
+{
+    "name": "William Jones",
+    "age": 63,
+    "address": {
+        "street": "Frazier Turnpike",
+        "city": "New Davidhaven",
+        "state": "Nebraska",
+        "zip": "23294"
+    },
+    "contact": {
+        "phone": "590.305.6151x4303",
+        "servicePhone": "800771066"
+    },
+    "birthday": "1962-03-05",
+    "ip": "81.66.178.105",
+    "foo": "bar",
+    "profile": {
+        "about": "Kind bad various set because shoulder power. Visit although thus yet actually sign.\nOther federal war successful they indicate. Foreign American agency maybe seven.",
+        "bio": "Expert west would defense remain star since dog. Contain just everything knowledge.\nLife religious as per fly."
+    },
+    "currency": [
+        "HRK",
+        "Croatian kuna"
+    ]
+}
