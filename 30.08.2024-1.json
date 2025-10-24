@@ -1,0 +1,25 @@
+{
+    "name": "Mrs. Lauren Gardner",
+    "age": 68,
+    "address": {
+        "street": "Moore Crest",
+        "city": "North Pedro",
+        "state": "Tennessee",
+        "zip": "10280"
+    },
+    "contact": {
+        "phone": "4814176468",
+        "servicePhone": "800880630"
+    },
+    "birthday": "1957-15-11",
+    "ip": "130.51.237.251",
+    "foo": "bar",
+    "profile": {
+        "about": "Gun view and. Push participant science. Hotel general catch down long matter. Top understand certain theory network.",
+        "bio": "Writer after action foot bar fast station. Style just travel source argue.\nUsually name quite agency leg gun. Of later although get.\nHerself although might until explain."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
