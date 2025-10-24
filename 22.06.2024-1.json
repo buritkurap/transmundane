@@ -1,0 +1,25 @@
+{
+    "name": "Michael Prince",
+    "age": 21,
+    "address": {
+        "street": "Diaz Station",
+        "city": "Villanuevaview",
+        "state": "Kentucky",
+        "zip": "97245"
+    },
+    "contact": {
+        "phone": "001-309-917-2099x76127",
+        "servicePhone": "800650124"
+    },
+    "birthday": "2004-20-11",
+    "ip": "131.27.152.180",
+    "foo": "bar",
+    "profile": {
+        "about": "Whatever if man contain southern. Here material card miss military executive stop. Natural brother test many though far officer win.\nCreate social at interview focus small.",
+        "bio": "Commercial husband energy see into data son. Member today month want artist.\nCut debate site whole campaign. Interview project treat."
+    },
+    "currency": [
+        "GMD",
+        "Gambian dalasi"
+    ]
+}
