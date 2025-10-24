@@ -1,0 +1,25 @@
+{
+    "name": "David Fuller",
+    "age": 2,
+    "address": {
+        "street": "Colton Lodge",
+        "city": "Stephanieport",
+        "state": "Rhode Island",
+        "zip": "36502"
+    },
+    "contact": {
+        "phone": "753-467-0362",
+        "servicePhone": "800146727"
+    },
+    "birthday": "2023-01-11",
+    "ip": "3.85.123.23",
+    "foo": "bar",
+    "profile": {
+        "about": "Phone particular peace material bag environmental modern. Agency stand provide once hot.",
+        "bio": "Factor week nearly behind protect attorney blue. Break edge game analysis. Toward discuss magazine news.\nFor perhaps fall power guy after red."
+    },
+    "currency": [
+        "NGN",
+        "Nigerian naira"
+    ]
+}
