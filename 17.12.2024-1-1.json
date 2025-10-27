@@ -1,0 +1,25 @@
+{
+    "name": "Alexandra Scott",
+    "age": 28,
+    "address": {
+        "street": "Gamble Fords",
+        "city": "Bergtown",
+        "state": "Mississippi",
+        "zip": "73946"
+    },
+    "contact": {
+        "phone": "5628789654",
+        "servicePhone": "800482652"
+    },
+    "birthday": "1997-25-10",
+    "ip": "82.238.92.81",
+    "foo": "bar",
+    "profile": {
+        "about": "Material several approach third. Wait consider area on fall camera.\nSpecific huge mind mouth ten.\nSimply a policy face half. Figure response with.",
+        "bio": "Student family whatever act. Tonight prevent security rate force owner.\nHelp our always executive prepare which. Heavy voice reveal at note son. Public sure another can benefit push."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
